@@ -37,7 +37,7 @@
         sym {
             display-name = "SYM";
             bindings = <
-&trans  &kp RA(E)  &kp LS(SLASH)  &kp RA(N8)  &kp RA(N9)  &kp GRAVE  &kp LS(N1)  &kp mac_lt  &kp mac_gt  &kp KP_EQUAL  &kp LS(N6)  &kp MINUS  &trans  &kp RA(MINUS)  &kp LS(NUMBER_7)  &kp RA(N7)  &kp RA(N0)  &kp LS(RIGHT_BRACKET)  &kp LS(MINUS)  &kp LS(N8)  &kp LS(N9)  &kp SLASH  &kp LS(PERIOD)  &kp RA(Q)  &trans  &kp BACKSLASH  &kp LS(NUMBER_4)  &kp LS(NUMBER_3)  &kp RA(RIGHT_BRACKET)  &kp LS(EQUAL)  &kp RIGHT_BRACKET  &kp LS(NUMBER_5)  &kp LS(N2)  &kp LS(BACKSLASH)  &kp LS(COMMA)  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &kp RA(E)  &kp LS(SLASH)  &kp RA(N8)  &kp RA(N9)  &kp GRAVE  &kp LS(N1)  &none  &none  &kp KP_EQUAL  &kp LS(N6)  &kp MINUS  &trans  &kp RA(MINUS)  &kp LS(NUMBER_7)  &kp RA(N7)  &kp RA(N0)  &kp LS(RIGHT_BRACKET)  &kp LS(MINUS)  &kp LS(N8)  &kp LS(N9)  &kp SLASH  &kp LS(PERIOD)  &kp RA(Q)  &trans  &kp BACKSLASH  &kp LS(NUMBER_4)  &kp LS(NUMBER_3)  &kp RA(RIGHT_BRACKET)  &kp LS(EQUAL)  &kp RIGHT_BRACKET  &kp LS(NUMBER_5)  &kp LS(N2)  &kp LS(BACKSLASH)  &kp LS(COMMA)  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
@@ -54,25 +54,5 @@
 
         extra_3 { status = "reserved"; };
    };
-    macros {
-        mac_lt: mac_lt {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            wait-ms = <20>;
-            tap-ms = <20>;
-            bindings = <&macro_press &kp LALT>,
-                       <&macro_tap &kp KP_N0 &kp KP_N6 &kp_KP_N0>,
-                       <&macro_release &kp LALT>;
-        };
-
-        mac_gt: mac_gt {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            wait-ms = <20>;
-            tap-ms = <20>;
-            bindings = <&macro_press &kp LALT>,
-                       <&macro_tap &kp KP_N0 &kp KP_N6 &kp_KP_N1>,
-                       <&macro_release &kp LALT>;
-        };
-    };
+   
 };
