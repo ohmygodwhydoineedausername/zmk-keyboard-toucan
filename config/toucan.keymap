@@ -37,7 +37,7 @@
         sym {
             display-name = "SYM";
             bindings = <
-&trans  &kp RA(E)  &kp UNDER  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp GRAVE  &kp LS(N1)  &kp LESS_THAN  &kp GREATER_THAN  &kp KP_EQUAL  &kp LS(N6)  &kp MINUS  &trans  &kp RA(MINUS)  &kp LS(NUMBER_7)  &kp LEFT_BRACE  &kp RIGHT_BRACE  &kp LS(RIGHT_BRACKET)  &kp LS(MINUS)  &kp LS(N8)  &kp LS(N9)  &kp SLASH  &kp LS(PERIOD)  &kp AT  &trans  &kp BACKSLASH  &kp LS(N3)  &kp PIPE  &kp RA(RIGHT_BRACKET)  &kp LS(EQUAL)  &kp RIGHT_BRACKET  &kp LS(NUMBER_5)  &kp LS(N2)  &kp LS(BACKSLASH)  &kp LS(COMMA)  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &kp RA(E)  &kp LS(SLASH)  &kp RA(N8)  &kp RA(N9)  &kp GRAVE  &kp LS(N1)  &kp LESS_THAN  &kp GREATER_THAN  &kp KP_EQUAL  &kp LS(N6)  &kp MINUS  &trans  &kp RA(MINUS)  &kp LS(NUMBER_7)  &kp RA(N7)  &kp RA(N0)  &kp LS(RIGHT_BRACKET)  &kp LS(MINUS)  &kp LS(N8)  &kp LS(N9)  &kp SLASH  &kp LS(PERIOD)  &kp RA(Q)  &trans  &kp BACKSLASH  &kp LS(NUMBER_4)  &kp LS(NUMBER_3)  &kp RA(RIGHT_BRACKET)  &kp LS(EQUAL)  &kp RIGHT_BRACKET  &kp LS(NUMBER_5)  &kp LS(N2)  &kp LS(BACKSLASH)  &kp LS(COMMA)  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
