@@ -23,21 +23,21 @@
         base {
             display-name = "BASE";
             bindings = <
-&kp ESCAPE  &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I  &kp O  &kp P  &kp LEFT_BRACKET  &kp TAB  &kp A  &kp S  &kp D  &kp F  &kp G  &kp H  &kp J  &kp K  &kp L  &kp SEMI  &kp SQT  &kp LCTRL  &kp Z  &kp X  &kp C  &kp V  &kp B  &kp N  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp ENTER  &kp DELETE  &kp LEFT_GUI  &kp BACKSPACE  &mo 1  &kp SPACE  &mo 2
+&kp ESCAPE  &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I  &kp O  &kp P  &kp LEFT_BRACKET  &kp TAB  &kp A  &kp S  &kp D  &kp F  &kp G  &kp H  &kp J  &kp K  &kp L  &kp SEMI  &kp SQT  &kp LCTRL  &kp Z  &kp X  &kp C  &kp V  &kp B  &kp N  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp ENTER  &kp LGUI  &kp BACKSPACE  &kp PRINTSCREEN  &mo 2  &mo 1  &kp SPACE
             >;
         };
 
         nav {
             display-name = "NAV";
             bindings = <
-&trans  &kp PAGE_UP  &kp BACKSPACE  &kp UP  &kp DELETE  &kp PAGE_DOWN  &kp LS(RIGHT_BRACKET)  &kp KP_N7  &kp KP_N8  &kp KP_N9  &kp SLASH  &kp MINUS  &kp PRINTSCREEN  &kp HOME  &kp LEFT  &kp DOWN  &kp RIGHT  &kp END  &kp SLASH  &kp KP_N4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp DOT  &kp LS(N0)  &trans  &studio_unlock  &kp C_VOL_DN  &kp K_MUTE  &kp C_VOLUME_UP  &kp K_UNDO  &kp RIGHT_BRACKET  &kp KP_N1  &kp KP_N2  &kp KP_N3  &kp COMMA  &trans  &kp LEFT_ALT  &trans  &kp RIGHT_ALT  &trans  &kp KP_NUMBER_0  &trans
+&trans  &kp PAGE_UP  &kp BACKSPACE  &kp UP  &kp DELETE  &kp PAGE_DOWN  &kp LS(RIGHT_BRACKET)  &kp KP_N7  &kp KP_N8  &kp KP_N9  &kp SLASH  &kp MINUS  &kp PRINTSCREEN  &kp HOME  &kp LEFT  &kp DOWN  &kp RIGHT  &kp END  &kp SLASH  &kp KP_N4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp DOT  &kp LS(N0)  &trans  &studio_unlock  &kp C_VOL_DN  &kp K_MUTE  &kp C_VOLUME_UP  &kp K_UNDO  &kp RIGHT_BRACKET  &kp KP_N1  &kp KP_N2  &kp KP_N3  &kp COMMA  &trans  &kp LEFT_ALT  &kp KP_NUMBER_0  &kp RIGHT_ALT  &trans  &kp KP_NUMBER_0  &trans
             >;
         };
 
         sym {
             display-name = "SYM";
             bindings = <
-&trans  &kp EXCL  &kp LS(SLASH)  &kp HASH  &kp DLLR  &kp PRCNT  &kp LS(N1)  &kp BACKSLASH  &kp LS(BACKSLASH)  &kp LS(N0)  &kp LS(N6)  &kp BSPC  &trans  &kp RA(MINUS)  &kp LS(NUMBER_7)  &none  &none  &kp LS(RIGHT_BRACKET)  &kp LS(MINUS)  &kp LS(N8)  &kp LS(N9)  &kp SLASH  &kp LS(PERIOD)  &kp GRAVE  &trans  &kp BACKSLASH  &kp LS(N3)  &none  &kp RA(RIGHT_BRACKET)  &kp LS(EQUAL)  &kp RIGHT_BRACKET  &kp LS(NUMBER_5)  &kp LS(N2)  &kp LS(BACKSLASH)  &kp LS(COMMA)  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &kp RA(E)  &kp UNDER  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp GRAVE  &kp LS(N1)  &kp LESS_THAN  &kp GREATER_THAN  &kp KP_EQUAL  &kp LS(N6)  &kp MINUS  &trans  &kp RA(MINUS)  &kp LS(NUMBER_7)  &kp LEFT_BRACE  &kp RIGHT_BRACE  &kp LS(RIGHT_BRACKET)  &kp LS(MINUS)  &kp LS(N8)  &kp LS(N9)  &kp SLASH  &kp LS(PERIOD)  &kp AT  &trans  &kp BACKSLASH  &kp LS(N3)  &kp PIPE  &kp RA(RIGHT_BRACKET)  &kp LS(EQUAL)  &kp RIGHT_BRACKET  &kp LS(NUMBER_5)  &kp LS(N2)  &kp LS(BACKSLASH)  &kp LS(COMMA)  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
