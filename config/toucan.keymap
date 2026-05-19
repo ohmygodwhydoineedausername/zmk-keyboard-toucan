@@ -24,40 +24,40 @@
         base {
             display-name = "BASE";
             bindings = <
-                &kp TAB   &kp Q &kp W &kp E &kp R &kp T   &kp Y &kp U  &kp I     &kp O   &kp P    &kp BSPC
-                &kp LCTRL &kp A &kp S &kp D &kp F &kp G   &kp H &kp J  &kp K     &kp L   &kp SEMI &kp SQT
-                &kp LSHFT &kp Z &kp X &kp C &kp V &kp B   &kp N &kp M  &kp COMMA &kp DOT &kp FSLH &kp ESC
-                                &kp LGUI &mo 1 &kp SPACE   &kp RET &mo 2 &kp RALT
+                &kp ESC           &kp Q &kp W &kp E &kp R &kp T   &kp DE_Z &kp U  &kp I     &kp O   &kp P    &kp DE_U_UMLAUT
+                &kp TAB   &mt LSHIFT A &kp S &kp D &kp F &kp G   &kp H &kp J  &kp K     &kp L   &mt RSHIFT DE_O_UMLAUT &kp DE_A_UMLAUT
+                &kp LCTRL      &kp DE_Y &kp X &kp C &kp V &kp B   &kp N &kp M  &kp DE_COMMA &kp DE_PERIOD &kp DE_MINUS &kp ENTER
+                                 &kp DEL &kp LGUI &kp BACKSPACE   &mo 1 &kp SPACE &mo 2
             >;
         };
 
         nav {
             display-name = "NAV";
             bindings = <
-                &kp TAB     &kp N1          &kp N2       &kp N3       &kp N4       &kp N5         &kp N6   &kp N7   &kp N8 &kp N9    &kp N0 &kp BSPC
-                &bt BT_CLR  &bt BT_SEL 0    &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4   &kp LEFT &kp DOWN &kp UP &kp RIGHT &trans &trans
-                &kp LSHFT   &studio_unlock  &trans       &trans       &trans       &trans         &trans   &trans   &trans &trans    &trans &trans
-                                                &kp LGUI     &trans       &kp SPACE      &kp RET  &trans   &kp RALT
+                &trans   &kp PAGE_UP  &kp BACKSPACE  &kp UP  &kp DEL  &kp PAGE_DOWN                   &kp KP_MULTIPLY   &kp N7   &kp N8 &kp N9    &kp KP_DIVIDE &kp DE_SZ
+                &kp PRINTSCREEN  &kp HOME   &kp LEFT &kp DOWN 2 &kp RIGHT 3 &kp END                   &kp KP_MINUS &kp N4 &kp N5 &kp N6 &kp KP_DOT &kp KP_EQUAL
+                &trans   &studio_unlock  &kp K_VOLUME_DOWN &kp K_MUTE &kp K_VOLUME_UP &kp K_UNDO         &kp KP_PLUS  &kp N1   &kp N2  &kp N3    &kp KP_COMMA &trans
+                                          &kp LALT     &trans       &trans                             &trans  &kp N0   &trans
             >;
         };
 
         sym {
             display-name = "SYM";
             bindings = <
-                &kp TAB   &kp EXCL &kp AT &kp HASH &kp DLLR &kp PRCNT   &kp CARET &kp AMPS  &kp KP_MULTIPLY &kp LPAR &kp RPAR &kp BSPC
-                &kp LCTRL &trans   &trans &trans   &trans   &trans      &kp MINUS &kp EQUAL &kp LBKT        &kp RBKT &kp BSLH &kp GRAVE
-                &kp LSHFT &trans   &trans &trans   &trans   &trans      &kp UNDER &kp PLUS  &kp LBRC        &kp RBRC &kp PIPE &kp TILDE
-                                          &kp LGUI &trans   &kp SPACE   &kp RET   &trans    &kp RALT
+                &trans   &kp DE_EURO &kp DE_UNDERSCORE &kp DE_LEFT_BRACKET &kp DE_RIGHT_BRACKET &kp DE_CARET     &kp DE_EXCLAMATION &kp DE_LESS_THAN  &kp DE_GREATER_THAN &kp DE_EQUAL &kp DE_AMPERSAND &trans
+                &trans &kp DE_BACKSLASH   &kp DE_SLASH &kp DE_LEFT_BRACE  &kp DE_RIGHT_BRACE  &kp DE_ASTERISK      &kp DE_QUESTION &kp DE_LEFT_PARENTHESIS &kp DE_RIGHT_PARENTHESIS  &kp DE_MINUS &kp DE_COLON &kp DE_AT_SIGN
+                &trans &kp DE_HASH   &kp DE_DOLLAR &kp DE_PIPE  &kp DE_TILDE  &kp DE_GRAVE                      &kp DE_PLUS &kp DE_PERCENT  &kp DE_DOUBLE_QUOTES  &kp DE_APOSTROPHE &kp DE_SEMICOLON &trans
+                                          &trans &trans   &trans                                                &trans   &trans    &trans
             >;
         };
 
         adj {
             display-name = "ADJ";
             bindings = <
-                &mo TAB   &trans &kp F7 &kp F8 &kp F9 &kp F12   &kp C_VOL_DN &kp C_MUTE  &kp C_VOL_UP &trans &trans &kp BSPC
-                &kp LCTRL &trans &kp F4 &kp F5 &kp F6 &kp F11   &trans       &trans      &trans       &trans &trans &trans
-                &bt LSHFT &trans &kp F1 &kp F2 &kp F3 &kp F10   &trans       &trans      &trans       &trans &trans &trans
-                                   &kp LGUI &mo NAV &kp SPACE   &kp RET &mo 2 &kp RALT
+                &trans   &kp F1 &kp F2 &kp F3 &kp F4 &kp F5                                   &kp F6 &kp F7  &kp F8 &kp F9 &kp F10 &kp F11
+                &bt BT_CLR &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4   &trans       &trans      &trans       &trans &trans &kp F12
+                &trans &studio_unlock &bt BT_PRV &bt BT_NXT &trans &trans                           &trans       &trans      &trans       &trans &trans &trans
+                                   &trans &trans &trans                                       &trans &trans &trans
             >;
         };
         extra_1 {
@@ -73,3 +73,4 @@
         };
     };
 };
+
